@@ -1,0 +1,637 @@
+{
+ "id": "law",
+ "name": "Law",
+ "maxWords": 110,
+ "concepts": [
+  {
+   "id": "rule-of-law",
+   "level": 1,
+   "title": "The rule of law",
+   "gloss": "Everyone, including the government, must obey the law.",
+   "sources": [
+    {
+     "name": "Dicey (1885)",
+     "text": "A. V. Dicey, Introduction to the Study of the Law of the Constitution: no one is above the law, and everyone is subject to the ordinary courts."
+    },
+    {
+     "name": "Bingham (2010)",
+     "text": "Tom Bingham, The Rule of Law: all people and authorities should be bound by laws that are made public, apply to the future, and are applied by the courts."
+    }
+   ],
+   "draft": "The rule of law is a very important concept in modern legal systems. It generally means that everyone should follow the law and that no one is above it. Many scholars have discussed this idea over the years, and it is often seen as a key part of democracy. It can be argued that the rule of law helps to protect people's rights and maintain order in society.",
+   "weak": [
+    "evidence",
+    "citation"
+   ]
+  },
+  {
+   "id": "separation-of-powers",
+   "level": 1,
+   "title": "The separation of powers",
+   "gloss": "Making laws, running the country and judging cases are kept apart.",
+   "sources": [
+    {
+     "name": "Montesquieu (1748)",
+     "text": "The Spirit of the Laws: liberty is at risk if the same person or body makes the laws, carries them out and judges disputes."
+    },
+    {
+     "name": "Constitutional Reform Act 2005",
+     "text": "This UK Act created a Supreme Court separate from the House of Lords. The Court opened in 2009."
+    }
+   ],
+   "draft": "The separation of powers is an important principle in many countries. It is generally understood as the idea that government power should be divided between different branches. This is thought to prevent any one group from having too much power. Several important thinkers have supported this idea, and some countries have made changes to their systems over time in order to follow it more closely.",
+   "weak": [
+    "evidence",
+    "citation"
+   ]
+  },
+  {
+   "id": "judicial-precedent",
+   "level": 1,
+   "title": "Judicial precedent",
+   "gloss": "Courts follow earlier decisions of higher courts.",
+   "sources": [
+    {
+     "name": "Stare decisis",
+     "text": "Lower courts are bound by the reasoning (the ratio decidendi) of higher courts in earlier cases with similar facts."
+    },
+    {
+     "name": "Practice Statement (1966)",
+     "text": "The House of Lords announced that it could depart from its own earlier decisions 'when it appears right to do so'."
+    }
+   ],
+   "draft": "Judicial precedent is a key feature of the legal system in many countries. It basically means that judges often follow decisions made in earlier cases. This can help to make the law more consistent and predictable. However, there may be situations where courts decide not to follow previous decisions. Overall, precedent plays a significant role in how the law develops over time.",
+   "weak": [
+    "evidence",
+    "claim"
+   ]
+  },
+  {
+   "id": "primary-secondary-legislation",
+   "level": 1,
+   "title": "Primary and secondary legislation",
+   "gloss": "Acts of Parliament, and rules made under their authority.",
+   "sources": [
+    {
+     "name": "Acts of Parliament",
+     "text": "Primary legislation is made by Parliament itself and is the highest form of law in the UK."
+    },
+    {
+     "name": "Statutory instruments",
+     "text": "Secondary (delegated) legislation is made by ministers or other bodies using powers given to them by an Act of Parliament."
+    }
+   ],
+   "draft": "Legislation is one of the most important sources of law. There are different types of legislation, which are sometimes called primary and secondary legislation. Primary legislation is generally made by the main law-making body, while secondary legislation may be made by other bodies. Both types of legislation are important, and they work together to create the legal rules that people must follow in society.",
+   "weak": [
+    "evidence",
+    "claim"
+   ]
+  },
+  {
+   "id": "presumption-of-innocence",
+   "level": 1,
+   "title": "The presumption of innocence",
+   "gloss": "A person accused of a crime is treated as innocent until proved guilty.",
+   "sources": [
+    {
+     "name": "Woolmington v DPP [1935]",
+     "text": "The House of Lords called it the 'golden thread' of English criminal law that the prosecution must prove the defendant's guilt."
+    },
+    {
+     "name": "Article 6(2) ECHR",
+     "text": "Everyone charged with a criminal offence shall be presumed innocent until proved guilty according to law."
+    }
+   ],
+   "draft": "The presumption of innocence is a fundamental principle of criminal justice. It generally means that a person is considered innocent until they are proven guilty. This principle is recognised in many legal systems and international documents. It is often seen as essential for protecting individuals from unfair treatment by the state, and it can be argued that it is one of the most important rights a person has.",
+   "weak": [
+    "evidence",
+    "citation"
+   ]
+  },
+  {
+   "id": "standard-of-proof",
+   "level": 2,
+   "title": "The standard of proof",
+   "gloss": "How sure a court must be before it decides.",
+   "sources": [
+    {
+     "name": "Criminal cases",
+     "text": "The prosecution must prove guilt beyond reasonable doubt, so that the jury is sure."
+    },
+    {
+     "name": "Re B (Children) [2008]",
+     "text": "In civil cases there is one standard: the balance of probabilities, meaning more probable than not."
+    }
+   ],
+   "draft": "The standard of proof refers to how convincing the evidence must be for a court to reach a decision. It may be different in different types of cases. In some cases the standard might be quite high, while in others it may be somewhat lower. Courts have discussed this issue in various cases, and it could be said that the standard of proof is an important part of ensuring fair outcomes.",
+   "weak": [
+    "evidence",
+    "hedging"
+   ]
+  },
+  {
+   "id": "offer-and-acceptance",
+   "level": 2,
+   "title": "Offer and acceptance",
+   "gloss": "How a contract is formed.",
+   "sources": [
+    {
+     "name": "Carlill v Carbolic Smoke Ball Co [1893]",
+     "text": "An advertisement promising £100 to anyone who caught flu after using the product was a unilateral offer, accepted by doing what it asked."
+    },
+    {
+     "name": "Fisher v Bell [1961]",
+     "text": "Goods displayed in a shop window are an invitation to treat, not an offer."
+    }
+   ],
+   "draft": "Offer and acceptance are generally considered to be essential elements in the formation of a contract. An offer is usually a statement of willingness to enter into an agreement, and acceptance is when the other party agrees to it. There have been many important cases in this area. Understanding offer and acceptance is very important because it helps to determine whether a contract actually exists.",
+   "weak": [
+    "evidence",
+    "citation"
+   ]
+  },
+  {
+   "id": "consideration",
+   "level": 2,
+   "title": "Consideration",
+   "gloss": "Each side must give something of value for a promise to be binding.",
+   "sources": [
+    {
+     "name": "Currie v Misa (1875)",
+     "text": "Consideration is some benefit to one party, or some loss or detriment to the other."
+    },
+    {
+     "name": "Chappell & Co v Nestlé [1960]",
+     "text": "Consideration must be sufficient but need not be adequate: even chocolate wrappers can count."
+    }
+   ],
+   "draft": "Consideration is an important concept in contract law. It is generally understood as something of value that is exchanged between the parties. Without consideration, a promise may not be legally binding in many situations. The courts have developed a number of rules about what counts as consideration. Overall, consideration is often seen as one of the key requirements for a valid contract.",
+   "weak": [
+    "evidence",
+    "claim"
+   ]
+  },
+  {
+   "id": "intention-to-create-legal-relations",
+   "level": 2,
+   "title": "Intention to create legal relations",
+   "gloss": "Whether the parties meant their agreement to be legally binding.",
+   "sources": [
+    {
+     "name": "Balfour v Balfour [1919]",
+     "text": "Agreements between husband and wife are presumed not to be intended as legally binding."
+    },
+    {
+     "name": "Edwards v Skyways [1964]",
+     "text": "In commercial agreements, the parties are presumed to intend legal relations, and this is hard to rebut."
+    }
+   ],
+   "draft": "Intention to create legal relations is one of the requirements for a contract to be valid. It generally refers to whether the parties meant their agreement to have legal consequences. In some situations, such as agreements between family members, the courts may be less likely to find this intention. In other situations, such as business agreements, it may be more likely. This area of law can be quite complex.",
+   "weak": [
+    "evidence",
+    "claim"
+   ]
+  },
+  {
+   "id": "duty-of-care",
+   "level": 2,
+   "title": "Duty of care in negligence",
+   "gloss": "When the law says one person must take care not to harm another.",
+   "sources": [
+    {
+     "name": "Donoghue v Stevenson [1932]",
+     "text": "Lord Atkin's 'neighbour principle': you must take reasonable care to avoid acts or omissions you can reasonably foresee would injure your neighbour."
+    },
+    {
+     "name": "Caparo Industries v Dickman [1990]",
+     "text": "A duty of care requires foreseeable harm, a relationship of proximity, and that it is fair, just and reasonable to impose a duty."
+    }
+   ],
+   "draft": "The duty of care is a central concept in the law of negligence. It generally refers to the legal obligation to avoid causing harm to others. The courts have developed this concept through a number of important cases over time. Whether a duty of care exists may depend on various factors. It can be argued that the duty of care is essential for protecting people from careless behaviour.",
+   "weak": [
+    "evidence",
+    "citation"
+   ]
+  },
+  {
+   "id": "breach-of-duty",
+   "level": 2,
+   "title": "Breach of duty: the reasonable person",
+   "gloss": "The standard of care the law expects.",
+   "sources": [
+    {
+     "name": "Blyth v Birmingham Waterworks (1856)",
+     "text": "Negligence is failing to do what a reasonable person would do, or doing what a reasonable person would not do."
+    },
+    {
+     "name": "Bolam v Friern Hospital [1957]",
+     "text": "A professional is not negligent if they acted in line with a responsible body of professional opinion."
+    }
+   ],
+   "draft": "Breach of duty is an important element of negligence. Once a duty of care has been established, the courts may consider whether this duty has been breached. This usually involves looking at whether the defendant acted reasonably. In some cases, such as those involving professionals, the test may be somewhat different. Breach of duty is therefore a key issue in many negligence claims.",
+   "weak": [
+    "evidence",
+    "hedging"
+   ]
+  },
+  {
+   "id": "causation-but-for",
+   "level": 3,
+   "title": "Causation: the 'but for' test",
+   "gloss": "Whether the defendant's breach actually caused the harm.",
+   "sources": [
+    {
+     "name": "Barnett v Chelsea and Kensington HMC [1969]",
+     "text": "A hospital negligently failed to examine a patient, but he would have died of arsenic poisoning anyway, so the hospital was not liable."
+    },
+    {
+     "name": "Fairchild v Glenhaven [2002]",
+     "text": "In some cases of disease caused by asbestos, the House of Lords relaxed the 'but for' test because the exact cause could not be proved."
+    }
+   ],
+   "draft": "Causation is an essential element in negligence cases. The courts often use the 'but for' test to decide whether the defendant caused the harm. This test asks whether the harm would have happened without the defendant's actions. However, the test may not always work well in complicated situations, and the courts have sometimes taken different approaches. Causation can therefore be a difficult area of law.",
+   "weak": [
+    "evidence",
+    "claim"
+   ]
+  },
+  {
+   "id": "remoteness",
+   "level": 3,
+   "title": "Remoteness of damage",
+   "gloss": "Which consequences of a breach a defendant must pay for.",
+   "sources": [
+    {
+     "name": "The Wagon Mound (No 1) [1961]",
+     "text": "A defendant is liable only for damage of a kind that was reasonably foreseeable."
+    },
+    {
+     "name": "Hughes v Lord Advocate [1963]",
+     "text": "If the type of harm was foreseeable, the exact way it happened need not have been."
+    }
+   ],
+   "draft": "Remoteness of damage is an important concept in the law of negligence. Even if the defendant caused the harm, they may not be responsible for all of the consequences. The courts generally consider whether the damage was too remote. This often involves the idea of foreseeability. Remoteness helps to limit liability, and it is often seen as necessary to ensure that outcomes are fair.",
+   "weak": [
+    "evidence",
+    "claim"
+   ]
+  },
+  {
+   "id": "actus-reus",
+   "level": 3,
+   "title": "Actus reus",
+   "gloss": "The physical element of a crime.",
+   "sources": [
+    {
+     "name": "R v Pittwood (1902)",
+     "text": "A railway gatekeeper who failed to close the gate was liable for an omission because he had a contractual duty to act."
+    },
+    {
+     "name": "R v Miller [1983]",
+     "text": "A person who accidentally creates a dangerous situation has a duty to act to limit the danger."
+    }
+   ],
+   "draft": "Actus reus is a Latin term which is commonly used in criminal law. It generally refers to the physical element of a crime, such as an act. In some cases, a failure to act can also be considered as actus reus, although this is usually only in certain situations. The courts have considered this issue in several cases. Actus reus is one of the key elements that must be proven.",
+   "weak": [
+    "evidence",
+    "citation"
+   ]
+  },
+  {
+   "id": "mens-rea",
+   "level": 3,
+   "title": "Mens rea",
+   "gloss": "The mental element of a crime.",
+   "sources": [
+    {
+     "name": "R v Woollin [1998]",
+     "text": "A jury may find intention if death or serious harm was a virtual certainty and the defendant appreciated this."
+    },
+    {
+     "name": "R v G [2003]",
+     "text": "Recklessness is subjective: the defendant must have been aware of a risk and it was unreasonable to take it."
+    }
+   ],
+   "draft": "Mens rea is an important concept in criminal law and refers to the mental element of a crime. It may include ideas such as intention and recklessness. The courts have discussed the meaning of these terms in a number of cases, and the definitions may have changed over time. It is generally accepted that mens rea is necessary in order to ensure that people are only punished when they are blameworthy.",
+   "weak": [
+    "evidence",
+    "hedging"
+   ]
+  },
+  {
+   "id": "strict-liability",
+   "level": 3,
+   "title": "Strict liability offences",
+   "gloss": "Crimes that do not require proof of a mental element.",
+   "sources": [
+    {
+     "name": "Sweet v Parsley [1970]",
+     "text": "Courts presume that a criminal offence requires mens rea unless Parliament clearly shows otherwise."
+    },
+    {
+     "name": "Gammon v Attorney-General of Hong Kong [1985]",
+     "text": "The presumption can be displaced, especially for regulatory offences concerning public safety."
+    }
+   ],
+   "draft": "Strict liability offences are crimes which may not require proof of mens rea. This means that a person could potentially be found guilty even if they did not intend to do anything wrong. These offences are often related to areas such as public safety. Strict liability is sometimes seen as controversial, as it may seem unfair in some situations. However, it can also have important benefits.",
+   "weak": [
+    "evidence",
+    "claim"
+   ]
+  },
+  {
+   "id": "vicarious-liability",
+   "level": 3,
+   "title": "Vicarious liability",
+   "gloss": "When an employer is liable for an employee's wrongdoing.",
+   "sources": [
+    {
+     "name": "Employers' liability",
+     "text": "An employer can be liable for torts committed by employees in the course of their employment."
+    },
+    {
+     "name": "Lister v Hesley Hall [2001]",
+     "text": "The House of Lords asked whether there was a close connection between the wrongdoing and the employment."
+    }
+   ],
+   "draft": "Vicarious liability is a legal principle where one person may be held responsible for the actions of another. This often applies in the context of employment, where an employer may be liable for the actions of an employee. The courts have developed various tests to decide when vicarious liability should apply. This area of law has developed significantly over time and remains an important topic.",
+   "weak": [
+    "evidence",
+    "citation"
+   ]
+  },
+  {
+   "id": "statutory-interpretation",
+   "level": 3,
+   "title": "Statutory interpretation",
+   "gloss": "How judges work out what Acts of Parliament mean.",
+   "sources": [
+    {
+     "name": "Whiteley v Chappell (1868)",
+     "text": "Under the literal rule, a man who voted in a dead person's name had not impersonated a 'person entitled to vote'."
+    },
+    {
+     "name": "Pepper v Hart [1993]",
+     "text": "Where legislation is ambiguous, courts may look at what ministers said in Parliament (Hansard)."
+    }
+   ],
+   "draft": "Statutory interpretation refers to the methods that judges use to understand the meaning of legislation. There are several different approaches that judges may use. Some approaches focus on the literal meaning of words, while others may consider the purpose of the law. Each approach may have advantages and disadvantages. Statutory interpretation is an important skill because the meaning of legislation is not always clear.",
+   "weak": [
+    "evidence",
+    "claim"
+   ]
+  },
+  {
+   "id": "parliamentary-sovereignty",
+   "level": 4,
+   "title": "Parliamentary sovereignty",
+   "gloss": "Parliament can make or unmake any law.",
+   "sources": [
+    {
+     "name": "Dicey (1885)",
+     "text": "Parliament has the right to make or unmake any law, and no person or body can override its legislation."
+    },
+    {
+     "name": "R (Miller) v Secretary of State [2017]",
+     "text": "The UK Supreme Court held that an Act of Parliament, not the government alone, was needed to start leaving the EU."
+    }
+   ],
+   "draft": "Parliamentary sovereignty is often regarded as a cornerstone of the UK constitution. It is usually understood to mean that Parliament can make or unmake any law, and that no other body can override its legislation. This principle has been described by influential writers and tested in important cases. Recent developments may have raised questions about how the principle operates in practice, and it may continue to evolve.",
+   "weak": [
+    "evidence",
+    "hedging"
+   ]
+  },
+  {
+   "id": "judicial-review",
+   "level": 4,
+   "title": "Judicial review",
+   "gloss": "Courts checking whether public bodies acted lawfully.",
+   "sources": [
+    {
+     "name": "CCSU v Minister for the Civil Service [1985]",
+     "text": "Lord Diplock named three grounds of review: illegality, irrationality and procedural impropriety."
+    },
+    {
+     "name": "Associated Provincial Picture Houses v Wednesbury [1948]",
+     "text": "A decision can be quashed if it is so unreasonable that no reasonable authority could have made it."
+    }
+   ],
+   "draft": "Judicial review is a process through which courts can review the decisions of public bodies. It is generally concerned with the way in which a decision was made rather than whether it was right. There are several grounds on which a decision may be challenged, and these have been developed through case law. Judicial review is widely seen as an important way of holding public bodies to account.",
+   "weak": [
+    "evidence",
+    "citation"
+   ]
+  },
+  {
+   "id": "misrepresentation",
+   "level": 4,
+   "title": "Misrepresentation",
+   "gloss": "A false statement that leads someone into a contract.",
+   "sources": [
+    {
+     "name": "Misrepresentation Act 1967",
+     "text": "A person misled into a contract by a false statement of fact may be able to end the contract or claim damages."
+    },
+    {
+     "name": "Bisset v Wilkinson [1927]",
+     "text": "An honest statement of opinion is not a statement of fact."
+    }
+   ],
+   "draft": "Misrepresentation occurs when one party makes a false statement that leads another party to enter into a contract. It is an area of contract law that has been shaped by both legislation and case law. Not every statement will count as a misrepresentation, and the courts may distinguish between statements of fact and statements of opinion. The remedies available can vary depending on the circumstances.",
+   "weak": [
+    "evidence",
+    "claim"
+   ]
+  },
+  {
+   "id": "frustration",
+   "level": 4,
+   "title": "Frustration of contract",
+   "gloss": "When events make a contract impossible or radically different.",
+   "sources": [
+    {
+     "name": "Taylor v Caldwell (1863)",
+     "text": "A contract to hire a music hall ended when the hall burned down before the concerts."
+    },
+    {
+     "name": "Davis Contractors v Fareham UDC [1956]",
+     "text": "Extra cost or hardship is not enough: performance must become radically different from what was agreed."
+    }
+   ],
+   "draft": "The doctrine of frustration may apply when an unexpected event makes it impossible or radically different to perform a contract. In such cases, the contract may be brought to an end. The courts have generally been cautious about applying this doctrine and it may only apply in limited circumstances. Important cases have helped to shape the doctrine, which continues to be relevant in commercial situations.",
+   "weak": [
+    "evidence",
+    "hedging"
+   ]
+  },
+  {
+   "id": "contributory-negligence",
+   "level": 4,
+   "title": "Contributory negligence",
+   "gloss": "When the claimant is partly to blame for their own harm.",
+   "sources": [
+    {
+     "name": "Law Reform (Contributory Negligence) Act 1945",
+     "text": "Damages may be reduced by as much as the court thinks just and equitable."
+    },
+    {
+     "name": "Froom v Butcher [1976]",
+     "text": "A car passenger who did not wear a seatbelt had their damages reduced, usually by 25% or 15%."
+    }
+   ],
+   "draft": "Contributory negligence is a partial defence in negligence cases. It may apply when the claimant has contributed to their own harm through their own carelessness. In such cases, the damages awarded to the claimant may be reduced. This principle is based on legislation as well as case law. It is often seen as a fair way of dividing responsibility between the parties involved.",
+   "weak": [
+    "evidence",
+    "citation"
+   ]
+  },
+  {
+   "id": "self-defence",
+   "level": 4,
+   "title": "Self-defence",
+   "gloss": "Using force to protect yourself or others.",
+   "sources": [
+    {
+     "name": "Criminal Justice and Immigration Act 2008, s 76",
+     "text": "The force used must be reasonable in the circumstances as the defendant believed them to be."
+    },
+    {
+     "name": "Palmer v The Queen [1971]",
+     "text": "A person defending themselves cannot be expected to 'weigh to a nicety' the exact force needed."
+    }
+   ],
+   "draft": "Self-defence is a well-known defence in criminal law. It may allow a person to use force to protect themselves or others in certain circumstances. The force used must generally be reasonable, although what counts as reasonable may depend on the situation. The law in this area comes from both legislation and case law. Self-defence raises important questions about how the law balances competing interests.",
+   "weak": [
+    "evidence",
+    "hedging"
+   ]
+  },
+  {
+   "id": "proportionality",
+   "level": 5,
+   "title": "Proportionality in human rights law",
+   "gloss": "How courts decide whether limiting a right is justified.",
+   "sources": [
+    {
+     "name": "European Convention on Human Rights",
+     "text": "Many rights, such as privacy and free expression, may be limited only where 'necessary in a democratic society'."
+    },
+    {
+     "name": "Bank Mellat v HM Treasury (No 2) [2013]",
+     "text": "The UK Supreme Court set out four questions: a legitimate aim, a rational connection, no less intrusive measure, and a fair balance."
+    }
+   ],
+   "draft": "Proportionality is increasingly important in public law, particularly in cases involving human rights. It is generally used to assess whether a measure that interferes with a right can be justified. Courts may consider a number of questions, such as whether the measure has a legitimate aim and whether it goes further than necessary. Proportionality has been developed in both domestic and European case law.",
+   "weak": [
+    "citation",
+    "claim"
+   ]
+  },
+  {
+   "id": "freedom-of-expression",
+   "level": 5,
+   "title": "Freedom of expression",
+   "gloss": "The right to hold and share opinions and information.",
+   "sources": [
+    {
+     "name": "Article 10 ECHR",
+     "text": "Everyone has the right to freedom of expression, subject to restrictions necessary in a democratic society."
+    },
+    {
+     "name": "Handyside v United Kingdom (1976)",
+     "text": "The European Court of Human Rights held that the right protects ideas that 'offend, shock or disturb'."
+    }
+   ],
+   "draft": "Freedom of expression is widely recognised as a fundamental human right. It is protected in international instruments and is often regarded as essential to democratic society. However, the right is not absolute and may be subject to certain restrictions. Courts have had to balance freedom of expression against other interests in a range of cases, and the limits of the right may vary between different states.",
+   "weak": [
+    "citation",
+    "hedging"
+   ]
+  },
+  {
+   "id": "legitimate-expectation",
+   "level": 5,
+   "title": "Legitimate expectation",
+   "gloss": "When a public body's promise can bind it.",
+   "sources": [
+    {
+     "name": "R v North and East Devon HA, ex p Coughlan [2001]",
+     "text": "A promise to residents of a 'home for life' created an expectation the court enforced."
+    },
+    {
+     "name": "CCSU v Minister for the Civil Service [1985]",
+     "text": "An established practice of consultation can create a legitimate expectation of being consulted."
+    }
+   ],
+   "draft": "The doctrine of legitimate expectation is an important principle in administrative law. It may protect individuals who have been led to expect a certain outcome or procedure from a public body. Such expectations can arise from promises or established practices. The courts have considered when these expectations should be protected, and whether the protection should be procedural or substantive. This remains a developing area.",
+   "weak": [
+    "citation",
+    "claim"
+   ]
+  },
+  {
+   "id": "trusts",
+   "level": 5,
+   "title": "Trusts",
+   "gloss": "Property held by one person for the benefit of another.",
+   "sources": [
+    {
+     "name": "Knight v Knight (1840)",
+     "text": "A valid trust needs three certainties: of intention, of subject matter and of objects (the beneficiaries)."
+    },
+    {
+     "name": "Saunders v Vautier (1841)",
+     "text": "Adult beneficiaries who together are entitled to all the property can end the trust."
+    }
+   ],
+   "draft": "A trust is a legal arrangement in which property is held by one person for the benefit of another. Trusts have a long history and are used for many different purposes. For a trust to be valid, certain requirements generally need to be met, and the courts have developed rules about these over time. Beneficiaries may also have important rights in relation to the trust property.",
+   "weak": [
+    "citation",
+    "claim"
+   ]
+  },
+  {
+   "id": "unjust-enrichment",
+   "level": 5,
+   "title": "Unjust enrichment",
+   "gloss": "Giving back a benefit received at someone else's expense.",
+   "sources": [
+    {
+     "name": "Lipkin Gorman v Karpnale [1991]",
+     "text": "A gambling club had to repay money a solicitor stole from his firm and gambled there."
+    },
+    {
+     "name": "Benedetti v Sawiris [2013]",
+     "text": "The UK Supreme Court asked four questions: was the defendant enriched, at the claimant's expense, was it unjust, and are there defences?"
+    }
+   ],
+   "draft": "Unjust enrichment is an area of law concerned with situations where one party has been enriched at the expense of another in circumstances that are considered unjust. In such cases, the law may require the enrichment to be reversed. The courts have developed a structured approach to these claims through a number of cases, although some aspects of the law may remain uncertain or debated.",
+   "weak": [
+    "citation",
+    "hedging"
+   ]
+  },
+  {
+   "id": "sources-of-international-law",
+   "level": 5,
+   "title": "Sources of international law",
+   "gloss": "Where the rules binding states come from.",
+   "sources": [
+    {
+     "name": "Statute of the ICJ, Article 38(1)",
+     "text": "The International Court of Justice applies treaties, international custom, general principles of law, and judicial decisions and scholarly writing."
+    },
+    {
+     "name": "UN Charter, Article 2(1)",
+     "text": "The United Nations is based on the sovereign equality of all its members."
+    }
+   ],
+   "draft": "International law is derived from a number of different sources. These are generally considered to include treaties, customary international law and general principles of law. Some other materials, such as judicial decisions and the writings of experts, may also be relevant. The sources of international law are set out in an important international document, and they are fundamental to understanding how international law operates.",
+   "weak": [
+    "citation",
+    "claim"
+   ]
+  }
+ ]
+}

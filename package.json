@@ -1,0 +1,18 @@
+{
+  "name": "upgrade",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A classroom writing game: students upgrade the same generic AI draft into disciplinary writing, then vote blind on the revisions, with the AI original hidden among them.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.23.2"
+  }
+}
